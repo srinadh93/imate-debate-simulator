@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Climate Policy Debate Simulator</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    section { margin-bottom: 24px; }
+    textarea { width: 100%; min-height: 140px; }
+    input, button { padding: 8px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <h1>Climate Policy Debate Simulator</h1>
+
+  <section>
+    <label for="topic">Debate Topic:</label><br>
+    <input id="topic" placeholder="e.g., Carbon pricing vs. subsidies" style="width:80%" />
+  </section>
+
+  <section>
+    <label for="rounds">Rounds (1-10):</label><br>
+    <input id="rounds" type="number" min="1" max="10" value="2" />
+  </section>
+
+  <section>
+    <button id="startBtn">Start Debate</button>
+  </section>
+
+  <section>
+    <h2>Transcript</h2>
+    <textarea id="transcript" readonly></textarea>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
